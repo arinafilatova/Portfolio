@@ -22,7 +22,7 @@
   const tags = items => `<div class="tag-list">${(items || []).map(item => `<span class="tag">${esc(item)}</span>`).join("")}</div>`;
   const list = items => `<ul class="clean-list">${(items || []).map(item => `<li>${esc(item)}</li>`).join("")}</ul>`;
   const routes = ["profile", "path", "skills", "process", "projects", "contact"];
-  const titles = {profile:"Портфолио",path:"Опыт и обучение",skills:"Навыки",process:"Как работаю",projects:"Мои работы",contact:"Контакты"};
+  const titles = {path:"Опыт и обучение",skills:"Навыки",process:"Как работаю",projects:"Мои работы",contact:"Контакты"};
   const state = { route:"profile", skillFilter:"all", projectFilter:"all", search:"", process:data.process[0].id, work:data.work.at(-1).id, education:data.education.at(-1).id, gallery:[], imageIndex:0, routeSync:false, initialized:false, keepTabFocus:false };
 
   // 01. ПОДСТАНОВКА ПРОФИЛЯ. Фотографию меняйте через profile.photo.
@@ -36,7 +36,10 @@
     $("#hero-photo").alt = `${p.firstName} ${p.lastName}`;
     $("#about-text").textContent = p.about;
     $("#about-transition").textContent = p.transition;
-    $$(".cv-link").forEach(a => a.href = safeUrl(p.resume));
+    $$("[data-resume]").forEach(link => {
+      const path = p.resumes?.[link.dataset.resume];
+      if (path) link.href = safeUrl(path);
+    });
     $$(".telegram-link").forEach(a => a.href = `https://t.me/${encodeURIComponent(p.telegram.replace(/^@/, ""))}`);
     $$(".email-link").forEach(a => a.href = `mailto:${p.email}`);
     $("#contact-email").textContent = p.email;
@@ -154,7 +157,9 @@
       if (!openProject(path[1])) { history.replaceState(null, "", "#projects"); if ($("#project-dialog").open) $("#project-dialog").close(); }
     } else if ($("#project-dialog").open) $("#project-dialog").close();
     state.routeSync = false;
-    document.title = `${titles[page]} — ${data.profile.firstName} ${data.profile.lastName}`;
+    const { firstName, lastName, role } = data.profile;
+    const profileTitle = `${firstName} ${lastName} — ${role.toLowerCase()}`;
+    document.title = page === "profile" ? profileTitle : `${titles[page]} · ${profileTitle}`;
     if (changed && state.initialized) { window.scrollTo({top:0,behavior:"instant"}); if (!$("#project-dialog").open && !state.keepTabFocus) $("h1, h2", $("#page-" + page))?.focus({preventScroll:true}); }
     state.keepTabFocus = false;
     state.initialized = true;

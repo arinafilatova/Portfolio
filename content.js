@@ -7,14 +7,17 @@
 window.PORTFOLIO = {
   // 01. ИМЯ, ФОТОГРАФИЯ И КОНТАКТЫ.
   profile: {
-    firstName: "Арина", lastName: "Филатова", role: "Системный аналитик · Бизнес-аналитик",
+    firstName: "Арина", lastName: "Филатова", role: "Системный и бизнес-аналитик",
     photo: "assets/images/arina-portrait.png",
-    description: "Требования, процессы и данные.\nПроекты системного аналитика.",
-    about: "Системный аналитик с опытом бизнес-анализа в финансовом секторе и опытом управления B2B-проектами. Описываю процессы в BPMN, работаю с пользовательскими сценариями и моделями данных.",
-    transition: "Перешла в системный анализ, чтобы соединить опыт сбора требований и взаимодействия с командами с технической проработкой систем и интеграций.",
+    description: "Бизнес-процессы, требования к системам и модели данных.\nКейсы по системному и бизнес-анализу.",
+    about: "Занималась бизнес-анализом в финансовом секторе. Моделировала процессы в BPMN, уточняла требования и готовила описания изменений для разработки. До этого больше трёх лет управляла B2B-проектами.",
+    transition: "В кейсах по системному анализу описываю пользовательские сценарии и взаимодействие систем, строю модели данных.",
     email: "arina.filatova.2014@bk.ru", telegram: "arina_filatova_07",
     phone: "+7 (985) 616-17-95", phoneHref: "+79856161795",
-    resume: "assets/documents/arina-filatova-cv.pdf",
+    resumes: {
+      system: "assets/documents/arina-filatova-cv-systems-analyst.pdf",
+      business: "assets/documents/arina-filatova-cv-business-analyst.pdf"
+    },
     portfolio: "https://drive.google.com/drive/folders/1mHmhx0mhMVfXtHuNYq8UNn7fq8Va3jxb"
   },
 

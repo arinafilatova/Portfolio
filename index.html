@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- ИЗМЕНЕНИЕ: название вкладки и описание для поисковой выдачи. -->
   <title>Арина Филатова — системный и бизнес-аналитик</title>
-  <meta name="description" content="Портфолио Арины Филатовой: системный анализ, BPMN, онбординг сотрудника, требования, модели данных и учебный проект Stets Home.">
+  <meta name="description" content="Портфолио Арины Филатовой по системному и бизнес-анализу. Модели бизнес-процессов BPMN, требования к системам и модели данных.">
   <meta name="theme-color" content="#623BB1">
   <meta property="og:title" content="Арина Филатова — системный и бизнес-аналитик">
-  <meta property="og:description" content="Требования, процессы и данные. Опыт и работы системного аналитика.">
+  <meta property="og:description" content="Кейсы по системному и бизнес-анализу. Бизнес-процессы, требования к системам и модели данных.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/images/arina-portrait.png" as="image">
   <link rel="stylesheet" href="styles.css">
   <!-- Сначала загружаются данные, затем логика. Не меняйте порядок файлов. -->
-  <script src="content.js" defer></script>
-  <script src="app.js" defer></script>
+  <script src="content.js?v=20261209" defer></script>
+  <script src="app.js?v=20261209" defer></script>
 </head>
 <body>
   <!-- Yandex.Metrika counter -->
@@ -69,16 +69,17 @@
         <div class="hero-visual">
           <div class="hero-orbit" aria-hidden="true"></div>
           <img id="hero-photo" class="hero-photo" src="assets/images/arina-portrait.png" alt="Арина Филатова" width="1200" height="1316" fetchpriority="high">
-          <span class="hero-photo-caption">Москва · Системный анализ</span>
+          <span class="hero-photo-caption">Москва · Системный и бизнес-анализ</span>
         </div>
         <div class="hero-copy">
           <p class="eyebrow">Портфолио</p>
           <h1 tabindex="-1"><span id="hero-first-name">Арина</span><span id="hero-last-name">Филатова</span></h1>
-          <p class="hero-role"><span aria-hidden="true"></span><span id="hero-role">Системный аналитик</span></p>
-          <p id="hero-description" class="hero-description">Требования, процессы и данные.<br>Проекты системного аналитика.</p>
+          <p class="hero-role"><span aria-hidden="true"></span><span id="hero-role">Системный и бизнес-аналитик</span></p>
+          <p id="hero-description" class="hero-description">Бизнес-процессы, требования к системам и модели данных.<br>Кейсы по системному и бизнес-анализу.</p>
           <div class="button-row">
             <a class="button button-primary" href="#projects">Мои работы <svg class="icon"><use href="#i-arrow"/></svg></a>
-            <a class="button button-quiet cv-link" href="assets/documents/arina-filatova-cv.pdf" download>Резюме <svg class="icon"><use href="#i-download"/></svg></a>
+            <a class="button button-quiet" data-resume="system" href="assets/documents/arina-filatova-cv-systems-analyst.pdf" download="Арина Филатова — системный аналитик.pdf">Резюме системного аналитика <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a class="button button-quiet" data-resume="business" href="assets/documents/arina-filatova-cv-business-analyst.pdf" download="Арина Филатова — бизнес-аналитик.pdf">Резюме бизнес-аналитика <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
           </div>
           <a class="text-link hero-more" href="#about" data-scroll-about>Немного обо мне <span aria-hidden="true">↓</span></a>
         </div>
@@ -86,7 +87,7 @@
       <div class="section-shell about-section" id="about">
         <div class="section-kicker"><span class="solid-dot"></span>Обо мне</div>
         <div class="about-grid">
-          <h2>Системный анализ<br>и опыт управления<br><span class="text-purple">проектами</span></h2>
+          <h2>Системный<br><span class="text-purple">и бизнес-анализ</span></h2>
           <div class="about-copy"><p id="about-text"></p><p id="about-transition"></p><a class="text-link" href="#path">Опыт и обучение <svg class="icon"><use href="#i-arrow"/></svg></a></div>
         </div>
         <div class="profile-links">
@@ -105,20 +106,20 @@
     </section>
 
     <section class="page section-shell" id="page-skills" role="tabpanel" aria-labelledby="tab-skills" hidden>
-      <div class="page-heading"><p class="section-kicker">Методы и инструменты</p><h2 tabindex="-1">Навыки <span class="text-purple">аналитика</span></h2><p>Нажми на навык, чтобы посмотреть, как он связан с моими задачами и материалами портфолио.</p></div>
+      <div class="page-heading"><p class="section-kicker">Системный и бизнес-анализ</p><h2 tabindex="-1">Навыки <span class="text-purple">аналитика</span></h2><p>Нажми на навык, чтобы посмотреть, как он связан с моими задачами и материалами портфолио.</p></div>
       <div class="section-toolbar"><div id="skill-filters" class="filters" role="group" aria-label="Фильтр навыков"></div><span id="skill-rating-note" class="subtle-note"></span></div>
       <div id="skills-grid" class="skills-grid"></div>
       <div class="tools-section"><h3>Инструменты и подходы</h3><div id="tools-list" class="tools-list"></div><p id="languages" class="languages"></p></div>
     </section>
 
     <section class="page section-shell" id="page-process" role="tabpanel" aria-labelledby="tab-process" hidden>
-      <div class="page-heading"><p class="section-kicker">Мой подход</p><h2 tabindex="-1">Что я <span class="text-pink">делаю</span></h2><p>От изучения задачи до согласованных материалов для команды разработки.</p></div>
+      <div class="page-heading"><p class="section-kicker">Мой подход</p><h2 tabindex="-1">Что я <span class="text-pink">делаю</span></h2><p>От анализа бизнес-процессов и сбора требований до описания работы систем и передачи материалов в разработку.</p></div>
       <div id="process-steps" class="process-steps" role="tablist" aria-label="Этапы работы"></div>
       <article id="process-detail" class="process-detail" role="tabpanel" tabindex="0"></article>
     </section>
 
     <section class="page section-shell" id="page-projects" role="tabpanel" aria-labelledby="tab-projects" hidden>
-      <div class="page-heading projects-heading"><div><p class="section-kicker">Портфолио</p><h2 tabindex="-1">Мои <span class="text-pink">работы</span></h2><p>Требования, BPMN, модели данных, интерфейсы и приёмка. Все представленные работы выполнены мной самостоятельно.</p></div><a id="portfolio-drive-link" class="text-link" href="https://drive.google.com/drive/folders/1mHmhx0mhMVfXtHuNYq8UNn7fq8Va3jxb" target="_blank" rel="noopener noreferrer">Папка портфолио <svg class="icon"><use href="#i-external"/></svg></a></div>
+      <div class="page-heading projects-heading"><div><p class="section-kicker">Портфолио</p><h2 tabindex="-1">Мои <span class="text-pink">работы</span></h2><p>Кейсы по системному и бизнес-анализу. Требования, модели бизнес-процессов и данных, интерфейсы и приёмка. Все представленные работы выполнены мной самостоятельно.</p></div><a id="portfolio-drive-link" class="text-link" href="https://drive.google.com/drive/folders/1mHmhx0mhMVfXtHuNYq8UNn7fq8Va3jxb" target="_blank" rel="noopener noreferrer">Папка портфолио <svg class="icon"><use href="#i-external"/></svg></a></div>
       <div class="section-toolbar projects-toolbar"><div id="project-filters" class="filters" role="group" aria-label="Фильтр работ"></div><label class="search-field"><svg class="icon"><use href="#i-search"/></svg><span class="sr-only">Поиск по работам</span><input id="project-search" type="search" placeholder="Найти работу" autocomplete="off"></label></div>
       <p id="projects-count" class="sr-only" aria-live="polite"></p>
       <div id="projects-grid" class="projects-grid"></div>
@@ -126,12 +127,12 @@
     </section>
 
     <section class="page section-shell" id="page-contact" role="tabpanel" aria-labelledby="tab-contact" hidden>
-      <div class="contact-layout"><div class="contact-intro"><p class="section-kicker">На связи</p><h2 tabindex="-1">Обсудим<br><span class="text-pink">вашу задачу?</span></h2><p>Готова рассказать о своём опыте, показать материалы и обсудить работу в команде.</p><a class="button button-primary telegram-link" href="https://t.me/arina_filatova_07" target="_blank" rel="noopener noreferrer">Написать в Telegram <svg class="icon"><use href="#i-external"/></svg></a></div><div class="contact-details"><a class="contact-row email-link" href="mailto:arina.filatova.2014@bk.ru"><span>Email</span><strong id="contact-email">arina.filatova.2014@bk.ru</strong><svg class="icon"><use href="#i-arrow"/></svg></a><a class="contact-row telegram-link" href="https://t.me/arina_filatova_07" target="_blank" rel="noopener noreferrer"><span>Telegram</span><strong id="contact-telegram">@arina_filatova_07</strong><svg class="icon"><use href="#i-external"/></svg></a><a class="contact-row" id="contact-phone-link" href="tel:+79856161795"><span>Телефон</span><strong id="contact-phone">+7 (985) 616-17-95</strong><svg class="icon"><use href="#i-arrow"/></svg></a><div class="contact-extra"><button type="button" class="text-link" id="copy-email"><svg class="icon"><use href="#i-copy"/></svg>Скопировать email</button><a class="text-link cv-link" href="assets/documents/arina-filatova-cv.pdf" download>Скачать резюме <svg class="icon"><use href="#i-download"/></svg></a></div><p class="location-note">Москва. Удалённо, гибрид или работа в офисе.</p></div></div>
+      <div class="contact-layout"><div class="contact-intro"><p class="section-kicker">На связи</p><h2 tabindex="-1">Обсудим<br><span class="text-pink">вашу задачу?</span></h2><p>Рассматриваю вакансии системного аналитика и бизнес-аналитика. Готова обсудить задачи команды и показать примеры работ.</p><a class="button button-primary telegram-link" href="https://t.me/arina_filatova_07" target="_blank" rel="noopener noreferrer">Написать в Telegram <svg class="icon"><use href="#i-external"/></svg></a></div><div class="contact-details"><a class="contact-row email-link" href="mailto:arina.filatova.2014@bk.ru"><span>Email</span><strong id="contact-email">arina.filatova.2014@bk.ru</strong><svg class="icon"><use href="#i-arrow"/></svg></a><a class="contact-row telegram-link" href="https://t.me/arina_filatova_07" target="_blank" rel="noopener noreferrer"><span>Telegram</span><strong id="contact-telegram">@arina_filatova_07</strong><svg class="icon"><use href="#i-external"/></svg></a><a class="contact-row" id="contact-phone-link" href="tel:+79856161795"><span>Телефон</span><strong id="contact-phone">+7 (985) 616-17-95</strong><svg class="icon"><use href="#i-arrow"/></svg></a><div class="contact-extra"><button type="button" class="text-link" id="copy-email"><svg class="icon"><use href="#i-copy"/></svg>Скопировать email</button><a class="text-link" data-resume="system" href="assets/documents/arina-filatova-cv-systems-analyst.pdf" download="Арина Филатова — системный аналитик.pdf">Резюме системного аналитика <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a><a class="text-link" data-resume="business" href="assets/documents/arina-filatova-cv-business-analyst.pdf" download="Арина Филатова — бизнес-аналитик.pdf">Резюме бизнес-аналитика <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a></div><p class="location-note">Москва. Удалённо, гибрид или работа в офисе.</p></div></div>
     </section>
     <noscript><p class="section-shell">Для переключения разделов, фильтров и таймлайнов включите JavaScript в браузере.</p></noscript>
   </main>
 
-  <footer class="site-footer"><a class="wordmark" href="#profile"><span>ARINA</span> FILATOVA<span class="wordmark-dot">.</span></a><p>Системный аналитик · Москва</p><span id="copyright">© 2026</span><button class="motion-control" id="motion-control" type="button" aria-pressed="false">Уменьшить анимацию</button></footer>
+  <footer class="site-footer"><a class="wordmark" href="#profile"><span>ARINA</span> FILATOVA<span class="wordmark-dot">.</span></a><p>Системный и бизнес-аналитик · Москва</p><span id="copyright">© 2026</span><button class="motion-control" id="motion-control" type="button" aria-pressed="false">Уменьшить анимацию</button></footer>
 
   <!-- ОКНА. Содержимое карточек берётся из content.js; разметку заполняет app.js. -->
   <dialog id="skill-dialog" class="modal skill-modal" aria-labelledby="skill-dialog-title"><div class="modal-inner"><button class="icon-button modal-close" data-close-dialog="skill-dialog" type="button" aria-label="Закрыть"><svg class="icon"><use href="#i-close"/></svg></button><div id="skill-dialog-content"></div></div></dialog>
